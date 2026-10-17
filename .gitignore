@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.venv/
+venv/
+
+# Downloaded datasets / archives (keep small policy/eval inputs)
+data/**/*.zip
+data/*/*/
+data/*/*.csv
+data/*/*.xlsx
+data/*/*.xls
+data/*/*.txt
+!data/Store_Policy/day18_example_policy.txt
+!data/Store_Policy/day20_evaluation.json
+
+# Trained models / local artifacts (keep class-name maps)
+models/*
+!models/.gitkeep
+!models/*.json
+
+# Generated local media
+reports/day17_voice_reply.wav
